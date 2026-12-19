@@ -1,4 +1,4 @@
-## Hi, I'm Jakob 👋
+## Hi, I'm Jakob 👋 𓀢𓀥𓀠𓀤𓀣
 
 Computer engineering student at Linköping University (M.Sc. Computer Science and Engineering), based between Linköping and Stockholm. Interested in AI, machine learning, electronics and software development.
 
