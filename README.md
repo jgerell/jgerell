@@ -2,7 +2,7 @@
 
 Computer engineering student at Linköping University (M.Sc. Computer Science and Engineering), based between Linköping and Stockholm. Interested in AI, machine learning, electronics and software development.
 
-Visit my personal website: [jakobgerell.se](https://jakobgerell.se) (coming soon)
+Visit my website: [jakobgerell.se](https://jakobgerell.se) (coming soon)
 
 ### Tech I use
 Python · C · C++ · Rust · TypeScript · JavaScript · Java · VHDL · Assembly · SQL
